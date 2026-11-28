@@ -5,6 +5,7 @@
 *.log
 *.user
 *~
+*.wad
 .vs/
 Debug/
 Release/
